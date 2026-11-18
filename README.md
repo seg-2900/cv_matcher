@@ -23,3 +23,6 @@ Planned Features :
 - Display a match score.
 - Identify missing skills and keywords.
 - Suggest ways to improve the CV.
+
+
+website link : https://seg-2900.github.io/cv_matcher/
